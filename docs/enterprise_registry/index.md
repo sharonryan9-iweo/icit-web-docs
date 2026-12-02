@@ -11,9 +11,9 @@ title: ICIT Enterprise Procurement Registry Terms of Use
 
 ## 1. Core Legal Framework & Fiscal Definition
 
-The corporate or public-sector entity accessing these portals ("The Enterprise") explicitly acknowledges that all transaction parameters, audit key acquisitions, access tokens, and annual directory subscriptions are classified contractually as **Technical Compliance, Supply-Chain Auditing, and Workforce Skills Development Expenditures**.
+The corporate or public-sector entity accessing these portals ("The Enterprise") explicitly acknowledges that all transaction parameters, audit key acquisitions, access tokens, and annual directory subscriptions are classified contractually as **Ethical & Safe AI Technical Compliance, Supply-Chain Auditing, and Workforce Skills Development Expenditures**.
 
-ICIT does not sell recruitment outcomes, subjective matchmaking, or hiring guarantees. The platform operates strictly as a deterministic verification and talent-discovery registry. All checkouts are governed by automated regional **Purchasing Power Parity (PPP)** multipliers based on your verified jurisdiction. ICIT enforces strict pricing standardization; the platform does not offer bespoke contract negotiation loops or arbitrary manual discounts. All fees are 100% non-refundable.
+Born from the urgent need for **Ethics and Safe AI** in an unregulated technology landscape, ICIT equips private enterprises, boards, and public-sector regulators with a vendor-independent, non-linear equilibrium verification standard—eliminating AI-generated resume fraud, demographic compensation bias, and unverified supply-chain code. ICIT does not sell recruitment outcomes, subjective matchmaking, or hiring guarantees. The platform operates strictly as a deterministic verification and talent-discovery registry. All checkouts are governed by automated regional **Purchasing Power Parity (PPP)** multipliers based on your verified jurisdiction. ICIT enforces strict pricing standardization; the platform does not offer bespoke contract negotiation loops or arbitrary manual discounts. All fees are 100% non-refundable.
 
 ---
 
