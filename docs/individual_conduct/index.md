@@ -1,101 +1,82 @@
-# 🏛️ ICIT INDIVIDUAL TERMS OF CONDUCT
+---
+layout: default
+title: ICIT Individual Terms of Conduct
+---
 
-**Document Identifier:** ICIT-LEGAL-IND-2026-V2  
-**Effective Date:** October 1, 2026  
+**Document Identifier:** `ICIT-LEGAL-IND-2026-V3`  
+**Effective Date:** December 2, 2026  
 **Governing Law:** State of Delaware, United States  
-**Corporate Owner:** Iweo Global Inc.  
+**Corporate Owner:** Iweo Global Inc. (State of Delaware Reg: `10661549`)  
 
 ---
 
 ## TERMS OF SERVICE
 
-Welcome to ICIT. This website and the verification services offered under ICIT (Integrous Cohesion for Intelligent Technologies), an operational division of Iweo Global Inc., are owned and operated entirely by the parent Delaware corporation. Throughout this document, the terms "we," "us," and "our" refer to Iweo Global Inc. By accessing or using our services, you agree to be bound by these terms.
+Welcome to the **Institute for Computational Integrity & Trust (ICIT)**, an operational division of **Iweo Global Inc.**, a Delaware corporation. Throughout this document, the terms "we," "us," and "our" refer to Iweo Global Inc. By accessing or using our verification sandboxes, credential registry, or assessment services, you ("the Practitioner") agree to be bound by these Terms of Conduct.
 
 ---
 
-### 1. DEFINITION OF THE PROTOCOL
+### 1. DEFINITION OF THE PROTOCOL & ETHICAL AI MANDATE
 
-By accessing the Integrous Cohesion for Intelligent Technologies (ICIT) verification environment, the candidate ("Practitioner") enters into a binding legal contract with Iweo Global Inc. ("the Company"). 
+Born from the urgent need for **Ethics and Safe AI** in an unregulated technology landscape, ICIT operates as a deterministic, zero-AI human engineering verification authority. By entering an ICIT evaluation environment across **Track 1 (`C-ISA`)**, **Track 2 (`C-SME`)**, **Track 3 (`C-CCS`)**, or **Track 4 (`C-TSD`)**, the Practitioner enters into a binding agreement with Iweo Global Inc.
 
-ICIT operates strictly as a deterministic technical performance registry that measures and records objective, system-level coding and architectural syntax cohesion baselines at a specific point in time. 
-
----
-
-### 2. THE CHRONOLOGICAL RE-BENCHMARKING REGULATION
-
-* **Active Status:** Every individual technical verification status issued by the Company carries an active validity window of twelve (12) calendar months from the exact timestamp of successful completion.
-
-* **Maintenance Window:** To maintain active verification registry status within the Enterprise Procurement Registry, the Practitioner must initiate and complete their automated re-benchmarking evaluation prior to their annual expiration date.
-
-* **Registry Status Update:** If a Practitioner fails to complete the renewal protocol before the expiration deadline, their verification registry status will transition to "Expired." To reactivate an expired profile, the Practitioner must register for a new evaluation slot under standard, currently applicable registration terms.
+ICIT objectively evaluates unassisted human architectural precision, mathematical invariant enforcement (`M + I = 10.00 ± 0.01` and `1.0-Delta` inertial braking), cryptographic soundness, and system-level threat resilience inside a locked, zero-retention cloud sandbox.
 
 ---
 
-### 3. ANTI-PROXY AND IDENTITY INTEGRITY DISCLOSURE
+### 2. THE 12-MONTH ANNUAL INTEGRITY & RE-BENCHMARKING CYCLE
 
-* **Identity Verification:** The Practitioner agrees to clear identity verification through our integrated identity management partner, Persona. The system validates the authenticity of the Practitioner's government-issued documentation and matching structural parameters.
-
-* **Source Provenance:** All code and architecture submitted to the evaluation sandbox environment must originate directly from the authenticated repository profile paired during account creation. 
-
-* **Violations:** Utilization of unauthorized code injection, generative AI patches outside sandbox parameters, or third-party proxy individuals will result in an immediate invalidation of the evaluation session with no recourse.
+* **Active Verified Status:** Every individual certification achieving a composite cohesion score of **85.0% or higher** (with zero hard-fail safety violations) carries an active validity window of **twelve (12) calendar months** from the exact timestamp of issuance, backed by a cryptographically signed PDF certificate and `SHA-256` registry attestation (`ICIT-CERT-...`).
+* **Automated Annual Recertification & 6% Inflation Adjustment:** All individual certification tiers (`C-ISA`, `C-SME`, `C-CCS`, `C-TSD`) operate on an annual 12-month compliance cycle. The Practitioner authorizes **Stripe** to process recurring annual recertification charges automatically on the 12-month anniversary, subject to a transparent **6% compound annual inflationary adjustment** to absorb distributed cloud compute and serverless audit infrastructure overhead. ICIT does not facilitate mid-cycle cancellations—practitioners either complete their annual recertification cycle or their credential automatically transitions to `INACTIVE / EXPIRED — ANNUAL RENEWAL REQUIRED` status.
 
 ---
 
-### 4. SUBSCRIPTIONS, MERCHANTS OF RECORD, AND FINANCIAL TERMS
+### 3. ANTI-PROXY, ZERO-AI & IDENTITY INTEGRITY DISCLOSURE
 
-* **Billing Infrastructure:** All payment transactions are handled securely via our authorized Merchant of Record, Paddle. Paddle acts as the merchant of record for customer service inquiries, billing management, and transaction compliance.
-
-* **Fee Structure:** All verification evaluation passes are subject to the pricing listed at checkout. The Company reserves the right to adjust fees for subsequent assessment terms upon reasonable notice prior to billing.
-
-* **Geographic Purchasing Power:** To support global developer equity, local market purchasing power adjustments are verified through location parameters checked during checkout. The use of Virtual Private Networks (VPNs) or fraudulent residency documentation to circumvent regional checkout routing is strictly prohibited and constitutes a material breach of these Terms.
+* **Identity Verification:** The Practitioner agrees to complete live identity verification through our integrated identity provider, **Persona**, confirming government-issued identity authenticity prior to sandbox access. Raw biometric imagery is never retained on ICIT servers.
+* **Strict Zero-AI & Anti-Cheating Enforcement:** All code, unit tests, and architectural threat models (`THREAT_MODEL.md`) submitted inside the proctored sandbox must be authored **100% independently by the authenticated Practitioner**. Copy-paste injection, external AI code generation, single-commit bulk code dumps (`> 180` lines), forbidden dynamic execution primitives (`eval`, `exec`, `pickle.loads`), or third-party proxy assistance will trigger an immediate hard-fail invalidation with zero refund and permanent audit logging.
+* **Zero-Retention Sandbox Purge:** Every candidate sandbox repository is ephemeral and purged (`HTTP 204`) immediately upon automated evaluation completion so your source code is never retained or reused.
 
 ---
 
-### 5. OBJECTIVE TECHNICAL MERIT MEASUREMENT
+### 4. PAYMENT PROCESSING & PURCHASING POWER PARITY (PPP)
 
-The ICIT framework provides automated, objective validation of systems engineering capabilities. Evaluation parameters are programmatically structured to measure technical resilience against system scale constraints, data processing capacity, and concurrency management. 
-
-The scoring engine evaluates purely syntax execution, system logic, and error-handling capabilities. 
-
----
-
-### 6. DATA HANDLING AND SYSTEM LAUNCHING POLICIES
-
-* **Idempotency Standards:** To enforce system integrity and eliminate administrative checkout errors, billing webhooks contain isolated token identifiers. Duplicate network actions generated by user actions are automatically deduplicated at the API gateway before transaction processing occurs.
-
-* **Data Processing Continuity:** Identity verification tokens are handled securely via our identity provider (Persona). The Practitioner acknowledges that maintaining verified identity continuity is a technical prerequisite for registration. Data retention, management, and deletion requests are governed explicitly by our Privacy Policy.
-
-* **System Interruption Policy:** In the event of an unplanned cloud pipeline interruption or platform connection drop during a live evaluation session, background monitors log the event state. Automated remediation protocols will determine if a session credit or retake is warranted.
-
-### 7. PROGRAMMATIC REMEDIATION, FINANCIAL ACCODMMODATION, AND SUBSEQUENT ASSESSMENT PROTOCOLS
-
-* **Definition of the Remediation Ecosystem:** In the event that an independent candidate records an uncohesive outcome on their initial calibration assessment, the Authority grants a conditional recovery path known as the Remediation Bundle. To maintain the structural purity of the credential, this bundle is an integrated, inseparable programmatic framework consisting of four core components:
-
-* **1. Open-Source Academy Material:** Foundational documentation, architectural theory, and system directives.
-
-* **2. Practice Sandbox Access:** A time-locked, cloud-compute simulation sandbox calibrated directly to the infrastructure capacity requirements of the candidate's specific track.
-
-* **3. P3 Cohesion Alignment Course:** The Authority's flagship human-centric module focused on metanoic alignment and the anchoring of technical intention to human safety.
-
-* **4. Subsequent Calibration Registration:** Exactly one (1) recertification attempt, seamlessly coupled with the training infrastructure to eliminate operational friction.
-
-* **Restrictive Access and Anti-Abuse Protocols** The Remediation Bundle is strictly classified as a sovereign individual benefit and is permanently withheld from the public domain or corporate procurement search engines. The option link to initiate a remediation checkout session is completely hidden on public-facing interfaces and is rendered programmatically via automated cohort outcome reports only. A candidate cannot bypass, share, or access this infrastructure unless their private system profile currently registers an active REQUIRES_REMEDIATION state-machine log.
-
-* **The Fixed-Time Accountability Window** To encourage decisiveness and enforce an uncompromised commitment to excellence, the Remediation Bundle and all associated infrastructure access points are **valid for a strict duration of seven (7) days (168 hours) ONLY**, commencing the exact second the payment transaction clears through the Merchant of Record (Paddle MoR). Upon the expiration of this 168-hour window, access to the technical sandbox and P3 alignment modules will programmatically terminate, and the system will automatically unlock the candidate's recertification test challenge.
-
-* **Financial Accommodation and Credit Compliance** To preserve candidate affordability without diluting the absolute asset value of the certification, the Authority authorizes financial assistance through Buy Now, Pay Later (BNPL) installment structures. This interest-free installment mechanism is restricted exclusively to the Remediation Track and subsequent reattempt passes. It cannot be extended to standard initial attempts or corporate registry subscriptions.
-
-### 8. **Refund and Cancellation Policy:** 
-
-* Due to the fully automated, cloud-based infrastructure of the ICIT verification protocol, all transactions are final. Because resources are provisioned instantly upon payment, **we enforce a strict no-refunds policy under any circumstances.** 
-
-* By purchasing an ICIT individual evaluation or enterprise registry subscription, you acknowledge and agree that all transactions are final. ICIT certification represents a firm commitment to technical excellence.
-
-* In the event of an unplanned platform or pipeline interruption, the backend architecture utilizes an automated, self-healing cron utility to detect, remediate, and restore affected instances, including the automatic allocation of session credits or intake reassessments where applicable.
-
-* System health, status queries, and edge cases are governed entirely by automated protocols and the static platform FAQs.
+* **Billing Infrastructure:** All payment transactions are processed securely via **Stripe**.
+* **Geographic Purchasing Power Parity (PPP):** To support equitable global access without lowering the **85.0% mastery threshold**, regional PPP adjustments (based on verified region) are applied dynamically at checkout. Using VPNs, proxies, or falsified residency details to circumvent regional checkout routing constitutes a material breach and results in immediate credential revocation without refund.
 
 ---
 
-_ICIT DATA REGISTRY VERIFICATION METRICS // ACTIVE SYSTEM STANDARDS ENFORCED_
+### 5. NON-LINEAR EQUILIBRIUM & TECHNICAL MERIT MEASUREMENT
+
+Grounded in the **Iweology Governance Matrix**, ICIT evaluates both **Deterministic Mechanics (`M`)** and **Human Stewardship (`W`)** across three ascending audit sub-levels (**Specification -> Execution -> Audited Embodiment**). Candidate records in the **Bias-Free 4-Track Talent Directory** strictly exclude **age, gender, and country** identifiers so hiring organizations evaluate practitioners purely on audited technical capability.
+
+---
+
+### 6. DATA HANDLING & SYSTEM RESILIENCE
+
+* **Idempotency Standards:** Payment webhooks and seat activation keys use cryptographic deduplication to prevent duplicate provisioning from network retries.
+* **Data Continuity:** Personal metadata handling and deletion rights are governed by our **Global Privacy Policy** (`docs.iweology.io/privacy-policy/`).
+* **System Interruption Policy:** In the event of an unplanned upstream cloud outage during a live proctored session, automated recovery routines restore affected evaluation windows at no additional cost.
+
+---
+
+### 7. PROGRAMMATIC 7-DAY REMEDIATION & RECERTIFICATION (`REM+REC`)
+
+* **Definition of the Remediation Bundle:** If a Practitioner records an uncohesive assessment outcome (`< 85.0%`), ICIT provides a targeted recovery pathway accessible exclusively via the private checkout link inside the candidate's diagnostic report. It comprises four integrated layers:
+  1. **Canonical Specification Directives:** Targeted study guidance mapped to deficient audit pillars.
+  2. **Isolated Practice Sandbox:** A time-locked practice environment calibrated to the candidate's track (`T1–T4`).
+  3. **P3 Behavioural & Equilibrium Alignment:** Calibration on test-first commit discipline and `M + I = 10.00 ± 0.01` invariants.
+  4. **One (1) Recertification Attempt:** Automatically unlocked at the conclusion of the training window.
+* **Fixed 168-Hour (7-Day) Accountability Window:** The Remediation Bundle is valid for a strict duration of **seven (7) days (168 hours)** from payment clearance via Stripe. Upon expiration of the 168-hour window, access to the practice workspace terminates and the subsequent recertification sandbox unlocks.
+
+---
+
+### 8. REFUND & NON-CANCELLATION POLICY
+
+* Because cloud sandboxes, cryptographic keys, and verification tokens are provisioned instantaneously upon payment, **all transactions are final and strictly non-refundable under any circumstances**.
+* ICIT does not facilitate mid-cycle cancellations. Practitioners either complete annual recertification on their 12-month anniversary or allow their certification status to transition to `INACTIVE / EXPIRED`.
+
+---
+
+`ICIT INDIVIDUAL TERMS OF CONDUCT | IWEO GLOBAL INC. (DELAWARE REG: 10661549) | INSTITUTE FOR COMPUTATIONAL INTEGRITY & TRUST`
 
