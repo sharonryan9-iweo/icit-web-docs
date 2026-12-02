@@ -1,3 +1,8 @@
+---
+layout: default
+title: ICIT Global Privacy Policy
+---
+
 # 🏛️ ICIT INDIVIDUAL TERMS OF CONDUCT
 
 **Document Identifier:** ICIT-LEGAL-IND-2026-V2  
