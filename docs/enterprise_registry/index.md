@@ -5,7 +5,8 @@ title: ICIT Enterprise Procurement Registry Terms of Use
 
 **Document Identifier:** `ICIT-REG-TOU-2026-V3`  
 **Effective Date:** December 2, 2026  
-**Governing Entity:** Iweo Global Inc. (State of Delaware Reg: `10661549`) — Operating the **Institute for Computational Integrity & Trust (ICIT)**  
+**Governing Entity:** Iweo Global Inc. (State of Delaware Reg: `10661549`)  
+**Operating Entity:** Institute for Computational Integrity & Trust (ICIT)  
 
 ---
 
