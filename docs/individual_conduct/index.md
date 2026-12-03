@@ -5,8 +5,8 @@ title: ICIT Individual Terms of Conduct
 
 **Document Identifier:** `ICIT-LEGAL-IND-2026-V3`  
 **Effective Date:** December 2, 2026  
-**Governing Law:** State of Delaware, United States  
-**Corporate Owner:** Iweo Global Inc. (State of Delaware Reg: `10661549`)  
+**Governing Entity:** Iweo Global Inc. (State of Delaware Reg: `10661549`)  
+**Operating Entity:** Institute for Computational Integrity & Trust (ICIT)  
 
 ---
 
