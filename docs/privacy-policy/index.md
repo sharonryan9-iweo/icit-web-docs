@@ -5,8 +5,9 @@ title: ICIT Global Privacy Policy
 
 **Document Identifier:** `ICIT-PRIV-2026-V3`  
 **Effective Date:** December 2, 2026  
-**Governing Entity:** Iweo Global Inc. (State of Delaware Reg: `10661549`) — Operating the **Institute for Computational Integrity & Trust (ICIT)**  
-
+**Governing Entity:** Iweo Global Inc. (State of Delaware Reg: `10661549`)  
+**Operating Entity:** Institute for Computational Integrity & Trust (ICIT)  
+  
 ---
 
 Iweo Global Inc. ("we," "us," or "our") operates the **Institute for Computational Integrity & Trust (ICIT)** verification and governance platform. Born from the urgent need for **Ethics and Safe AI** in an unregulated technology landscape, ICIT is architected on a **Zero-Retention & Bias-Free Data Minimization Standard**. This Privacy Policy outlines how we collect, process, protect, and purge personal information in compliance with the General Data Protection Regulation (GDPR), the California Consumer Privacy Act (CCPA/CPRA), South Africa's Protection of Personal Information Act (POPIA), and global data protection standards.
